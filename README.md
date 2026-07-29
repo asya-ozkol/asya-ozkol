@@ -1,31 +1,65 @@
-<h1 align="center">Hi, I'm Asya 👋</h1>
+<h1 align="center">Hi there, I'm Asya 👋</h1>
 
 <p align="center">
-  Computer Engineering Student • Full-Stack Developer
+  <strong>Computer Engineering Student • Full-Stack Developer</strong>
 </p>
 
 <p align="center">
-  I enjoy building modern web applications and continuously learning new technologies.
+  Passionate about building modern web applications, exploring mobile development, and continuously improving my software engineering skills.
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Engineering Student
-- 💻 Interested in Full-Stack Development
-- 🌱 Currently learning new technologies every day
-- 🚀 Open to new opportunities and collaborations
+🎓 I'm a fourth-year Computer Engineering student.
+
+💻 I enjoy developing modern web applications with React and TypeScript.
+
+📱 I'm also interested in mobile development with Swift.
+
+🌱 Currently expanding my knowledge in software engineering, backend development, and Python.
+
+🚀 I'm always looking for opportunities to learn, build, and collaborate on meaningful projects.
+
+---
 
 ## 🛠️ Tech Stack
 
-Coming soon...
+### Languages
+
+- TypeScript
+- JavaScript
+- Python
+- Java
+- C
+- C#
+- Swift
+
+### Frontend
+
+- React
+- HTML5
+- CSS3
+
+### CMS
+
+- WordPress
+
+### Tools
+
+- Git
+- GitHub
+- VS Code
+
+---
 
 ## 📌 Featured Projects
 
-- 🚀 Project 1
-- 🚀 Project 2
+Coming soon...
 
-## 📫 Contact
+---
 
-- GitHub: @asya-ozkol
+## 📫 Connect with Me
+
+- GitHub: **@asya-ozkol**
