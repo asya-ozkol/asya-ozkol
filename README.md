@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Asya 👋</h1>
 
-<!--
-**asya-ozkol/asya-ozkol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Computer Engineering Student • Full-Stack Developer
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  I enjoy building modern web applications and continuously learning new technologies.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Engineering Student
+- 💻 Interested in Full-Stack Development
+- 🌱 Currently learning new technologies every day
+- 🚀 Open to new opportunities and collaborations
+
+## 🛠️ Tech Stack
+
+Coming soon...
+
+## 📌 Featured Projects
+
+- 🚀 Project 1
+- 🚀 Project 2
+
+## 📫 Contact
+
+- GitHub: @asya-ozkol
