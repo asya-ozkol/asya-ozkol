@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Asya 👋</h1>
 
 <p align="center">
-  <strong>Computer Engineering Student • Full-Stack Developer</strong>
+  <strong>Computer Engineering Student • Frontend Developer</strong>
 </p>
 
 <p align="center">
